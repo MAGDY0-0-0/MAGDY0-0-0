@@ -1,40 +1,43 @@
-## Hi, I'm Mohamed Magdy
+## Hi, I'm Mohammed Magdy
 
-Computer Science student, currently working my way from coursework Java into
-machine learning engineering — deliberately, and in public.
+Computer Science student at AAST in Egypt (year 3). I'm working towards backend
+engineering with machine learning in it: services that hold up in production,
+and ML results that hold up to scrutiny.
 
-### What I'm building
+### Experience
 
-**[ml-learning-os](https://github.com/MAGDY0-0-0/ml-learning-os)** — a local web app
-that holds a full ML-engineering curriculum and *enforces* the discipline that
-usually gets skipped. It won't let me mark a project complete until it passes an
-eight-point data-leakage audit based on
-[Kapoor & Narayanan (2022)](https://arxiv.org/abs/2207.07048), the study that
-found those errors in 329 papers across 17 fields.
+**AI evaluation at [Outlier AI](https://outlier.ai)**, paid contract work.
+I started as a contributor and was promoted to reviewer.
 
-Built with FastAPI, SQLModel and SQLite. 23 tests, including proof that a
-submitted infinite loop times out instead of hanging the server.
+- I evaluate and rate AI model outputs.
+- I work on multilingual evaluation projects.
+- As a reviewer, I QA other contributors' work.
 
-### Selected projects
+This is evaluation work, not model building, but it is hands-on experience of
+how model output quality gets judged in a production data pipeline.
 
-| Project | What it is |
-|---|---|
-| [ml-learning-os](https://github.com/MAGDY0-0-0/ml-learning-os) | Curriculum app with sandboxed exercises, spaced repetition and a rigor gate |
-| [tictactoe-tournament](https://github.com/MAGDY0-0-0/tictactoe-tournament) | Networked multiplayer tournament: game server, match handling, database layer |
-| [apex-raceway](https://github.com/MAGDY0-0-0/apex-raceway) | Front-end project with a small API behind it |
-| [java-fundamentals](https://github.com/MAGDY0-0-0/java-fundamentals) | 20 OOP exercises from my first programming courses |
+### Projects
 
-### Currently learning
+| Project | What it is | Stack |
+|---|---|---|
+| [ml-learning-os](https://github.com/MAGDY0-0-0/ml-learning-os) | A local app that holds an ML-engineering curriculum and won't mark a project complete until it passes an 8-point data-leakage audit based on [Kapoor & Narayanan (2022)](https://arxiv.org/abs/2207.07048). Exercises are graded in a subprocess runner with timeouts, and the test suite proves an infinite loop is cut off | Python, FastAPI, SQLModel, SQLite, pytest |
+| [tictactoe-tournament](https://github.com/MAGDY0-0-0/tictactoe-tournament) | Four-player networked tournament: a socket server with a thread per match, a JavaFX client with a live bracket, and SQLite win-rate views | Java, sockets, JavaFX, SQLite, Maven |
+| [apex-raceway](https://github.com/MAGDY0-0-0/apex-raceway) | Car-dealership web app with accounts, inquiries, service bookings and a parts shop, running on a session-based PHP API | JavaScript, PHP (PDO), MySQL |
+| [java-gui-projects](https://github.com/MAGDY0-0-0/java-gui-projects) | Swing login screens backed by SQL Server over JDBC | Java, Swing, JDBC |
+| [java-fundamentals](https://github.com/MAGDY0-0-0/java-fundamentals) | OOP exercises from my first programming courses, one folder each | Java |
 
-`Python` `PyTorch` `pandas` `scikit-learn` — working through transformers and
-model evaluation. Next: getting a model deployed behind a real endpoint rather
-than stopping at a notebook.
+### What my repos show
 
-### Tools
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat&logo=openjdk&logoColor=white)
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat&logo=pytorch&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat&logo=fastapi&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
+![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat&logo=php&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat&logo=mysql&logoColor=white)
 ![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat&logo=sqlite&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
+
+### Learning now
+
+`pandas` `scikit-learn` `PyTorch`. Next is a model I train myself and serve
+behind a real API endpoint rather than leaving it in a notebook.
